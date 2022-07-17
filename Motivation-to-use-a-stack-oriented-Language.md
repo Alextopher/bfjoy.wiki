@@ -102,7 +102,7 @@ We've spent more characters and have spent nearly the same amount of time in _mo
 
 ## Conclusion
 
-TO summarize we've identified two general _preferences_ related to memory:
+To summarize we've identified two general _preferences_ related to memory:
 
 1. Keep your data on your right.
 
