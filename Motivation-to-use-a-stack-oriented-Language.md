@@ -1,6 +1,6 @@
 Compiling Brainfuck from a stack-oriented language is not a novel idea (TODO: create a list of similar languages). I _claim_ that I came up with the idea to use one independently. 
 
-## Brief introduction to the stack-oriented programming
+## Brief introduction to stack-oriented programming
 
 Here are some general ideas common to stack-oriented programming languages.
 
