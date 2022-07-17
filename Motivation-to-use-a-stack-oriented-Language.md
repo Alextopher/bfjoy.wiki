@@ -100,7 +100,7 @@ runtime: 8001
 
 We've spent more characters and have spent nearly the same amount of time in _moving_ our data than we spent on generating it. A clear pattern arises: having a sparse tape requires code that is both **uglier** and **slower**. We want to maintain a dense tape.
 
-### Conclusion
+## Conclusion
 
 TO summarize we've identified two general _preferences_ related to memory:
 
